@@ -197,21 +197,30 @@ h1 {
   height: 18px;
 }
 
-@media (max-width: 520px) {
-  .card {
-    margin: 20px;
-  }
-  .data {
-    padding: 20px;
-  }
-  h1 {
-    font-size: 28px;
-  }
-  .company-logo {
-    width: 48px;
-    height: 48px;
-    min-width: 48px;
-  }
+@media (max-width:900px){
+  .card{max-width:92%;margin:24px auto}
+  .data{padding:20px}
+  h1{font-size:28px}
+  .company-logo{width:48px;height:48px;min-width:48px}
+  .skill{font-size:16px;padding:6px 12px}
+  .links{gap:10px}
+}
+
+@media (max-width:520px){
+  :root{--card:transparent}
+  .card{margin:16px;padding:0}
+  .data{padding:16px}
+  h1{font-size:24px}
+  .data p{font-size:14px}
+  .company-logo{width:44px;height:44px;min-width:44px}
+  .links{flex-wrap:wrap}
+  .links a{flex:1 1 48%; justify-content:center;padding:10px;border-radius:10px}
+  .links a + a{margin-left:0}
+  .certs{padding:10px 0}
+  .experience{padding:14px}
+  .skill-list{gap:10px}
+  .skill{font-size:14px;padding:6px 10px;border-radius:10px}
+  .skill-list{justify-content:flex-start}
 }
 
 .data {

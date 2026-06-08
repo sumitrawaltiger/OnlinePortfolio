@@ -5,6 +5,8 @@ import InfosysLogo from './assets/infosys.svg';
 import MercedesLogo from './assets/mercedes-benz.svg';
 import PublicisLogo from './assets/publicissapient.svg';
 import CredlyLogo from './assets/credly.svg';
+import LinkedInLogo from './assets/linkedin.svg';
+import GitHubLogo from './assets/github.svg';
 
 function App() {
   return (
@@ -47,6 +49,7 @@ function Intro() {
           target="_blank"
           rel="noopener noreferrer"
         >
+          <img className="link-icon" src={LinkedInLogo} alt="LinkedIn" />
           LinkedIn
         </a>
         <a
@@ -54,6 +57,7 @@ function Intro() {
           target="_blank"
           rel="noopener noreferrer"
         >
+          <img className="link-icon" src={GitHubLogo} alt="GitHub" />
           GitHub
         </a>
       </div>
