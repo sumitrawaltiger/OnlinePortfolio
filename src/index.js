@@ -1,6 +1,10 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
+import InfosysLogo from './assets/infosys.svg';
+import MercedesLogo from './assets/mercedes-benz.svg';
+import PublicisLogo from './assets/publicissapient.svg';
+import CredlyLogo from './assets/credly.svg';
 
 function App() {
   return (
@@ -8,6 +12,8 @@ function App() {
       <Avatar />
       <div className="data">
         <Intro />
+        <Certifications />
+        <Experience />
         <SkillList />
       </div>
     </div>
@@ -25,6 +31,14 @@ function Intro() {
       <p>
         Full-stack web developer expert in Java,Python and Typescript. When not coding I like to do swimming, play badminton or just enjoy Sun at the beach.
       </p>
+      <div className="links">
+        <a href="https://www.credly.com/users/sumit-rawal658/badges#credly" target="_blank" rel="noopener noreferrer">
+          <img className="link-icon" src={CredlyLogo} alt="Credly" />
+          Credly
+        </a>
+        <a href="https://www.linkedin.com/in/lawyersumitrawal" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/sumitrawaltiger/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
     </div>
   );
 }
@@ -71,6 +85,43 @@ function Skill({ skill, emoji, color, textColor = 'black' }) {
     >
       {skill} {emoji}
     </span>
+  );
+}
+
+function Certifications() {
+  return (
+    <div className="certs">
+      <h3>Certifications</h3>
+      <p>
+        7x AWS certified • 2x Azure certified • Kubernetes & Terraform certified architect.
+      </p>
+      <p>
+        Also certified in Java, Python and Spring.
+      </p>
+    </div>
+  );
+}
+
+function Experience() {
+  return (
+    <div className="experience">
+      <h3>Experience</h3>
+      <ul className="company-list">
+        <li className="company-item">
+          <img className="company-logo" src={InfosysLogo} alt="Infosys logo" />
+          <span>Infosys (for client Honda Cars India Limited)</span>
+        </li>
+        <li className="company-item">
+          <img className="company-logo" src={MercedesLogo} alt="Mercedes Benz logo" />
+          <span>Mercedes Benz</span>
+        </li>
+        <li className="company-item">
+          <img className="company-logo" src={PublicisLogo} alt="Publicis Sapient logo" />
+          <span>Publicis Sapient (for Nissan Global)</span>
+        </li>
+      </ul>
+      <p>12 years of experience as a Java Full Stack developer.</p>
+    </div>
   );
 }
 
