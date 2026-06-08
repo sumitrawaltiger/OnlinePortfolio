@@ -29,15 +29,33 @@ function Intro() {
     <div>
       <h1>Sumit Rawal</h1>
       <p>
-        Full-stack web developer expert in Java,Python and Typescript. When not coding I like to do swimming, play badminton or just enjoy Sun at the beach.
+        Full-stack web developer expert in Java,Python and Typescript. When not
+        coding I like to do swimming, play badminton or just enjoy Sun at the
+        beach.
       </p>
       <div className="links">
-        <a href="https://www.credly.com/users/sumit-rawal658/badges#credly" target="_blank" rel="noopener noreferrer">
+        <a
+          href="https://www.credly.com/users/sumit-rawal658/badges#credly"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <img className="link-icon" src={CredlyLogo} alt="Credly" />
           Credly
         </a>
-        <a href="https://www.linkedin.com/in/lawyersumitrawal" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/sumitrawaltiger/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a
+          href="https://www.linkedin.com/in/lawyersumitrawal"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+        <a
+          href="https://github.com/sumitrawaltiger/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
       </div>
     </div>
   );
@@ -93,11 +111,10 @@ function Certifications() {
     <div className="certs">
       <h3>Certifications</h3>
       <p>
-        7x AWS certified • 2x Azure certified • Kubernetes & Terraform certified architect.
+        7x AWS certified • 2x Azure certified • Kubernetes & Terraform certified
+        architect.
       </p>
-      <p>
-        Also certified in Java, Python and Spring.
-      </p>
+      <p>Also certified in Java, Python and Spring.</p>
     </div>
   );
 }
@@ -112,11 +129,19 @@ function Experience() {
           <span>Infosys (for client Honda Cars India Limited)</span>
         </li>
         <li className="company-item">
-          <img className="company-logo" src={MercedesLogo} alt="Mercedes Benz logo" />
+          <img
+            className="company-logo"
+            src={MercedesLogo}
+            alt="Mercedes Benz logo"
+          />
           <span>Mercedes Benz</span>
         </li>
         <li className="company-item">
-          <img className="company-logo" src={PublicisLogo} alt="Publicis Sapient logo" />
+          <img
+            className="company-logo"
+            src={PublicisLogo}
+            alt="Publicis Sapient logo"
+          />
           <span>Publicis Sapient (for Nissan Global)</span>
         </li>
       </ul>
@@ -124,7 +149,6 @@ function Experience() {
     </div>
   );
 }
-
 
 const rootElement = document.getElementById('root');
 const root = createRoot(rootElement);
